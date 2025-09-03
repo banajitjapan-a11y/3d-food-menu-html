@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Q² Food Menu</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fdf6e3;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 10px;
+    }
+    h1 {
+      text-align: center;
+      color: #d35400;
+    }
+    .food-item {
+      display: flex;
+      margin: 20px 0;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      background-color: #fff;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    }
+    .food-item img {
+      width: 150px;
+      height: 150px;
+      border-radius: 10px;
+      object-fit: cover;
+      margin-right: 20px;
+    }
+    .food-details {
+      flex: 1;
+    }
+    .food-details h2 {
+      margin: 0;
+      color: #e74c3c;
+    }
+    .food-details p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Q² Food Menu</h1>
+
+  <div class="food-item">
+    <img src="https://via.placeholder.com/150?text=Chicken+Momo" alt="Chicken Momo">
+    <div class="food-details">
+      <h2>Chicken Momo</h2>
+      <p><strong>Ingredients:</strong> Chicken, Onion, Spices</p>
+      <p><strong>Price:</strong> ₹150</p>
+      <p><strong>Quantity Available:</strong> 20</p>
+    </div>
+  </div>
+
+  <div class="food-item">
+    <img src="https://via.placeholder.com/150?text=Paneer+Pizza" alt="Paneer Pizza">
+    <div class="food-details">
+      <h2>Paneer Pizza</h2>
+      <p><strong>Ingredients:</strong> Paneer, Cheese, Tomato Sauce</p>
+      <p><strong>Price:</strong> ₹250</p>
+      <p><strong>Quantity Available:</strong> 10</p>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
